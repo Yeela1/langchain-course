@@ -39,6 +39,12 @@ def main():
 
     print(response.content)
 
+    print("PROJECT:", os.getenv("LANGSMITH_PROJECT") or os.getenv("LANGCHAIN_PROJECT"))
+    print("TRACING:", os.getenv("LANGSMITH_TRACING") or os.getenv("LANGCHAIN_TRACING_V2"))
+    print("ENDPOINT:", os.getenv("LANGSMITH_ENDPOINT"))
+    print("HAS KEY:", bool(os.getenv("LANGSMITH_API_KEY") or os.getenv("LANGCHAIN_API_KEY")))
+
+
 
 if __name__ == "__main__":
     main()
